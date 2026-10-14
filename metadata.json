@@ -1,0 +1,7 @@
+{
+  "name": "Braj Khoya-Paya",
+  "description": "A responsive lost-and-found and missing persons sighting platform for Vrindavan, Mathura, and the Braj region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
